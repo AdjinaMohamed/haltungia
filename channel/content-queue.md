@@ -26,3 +26,8 @@
   (about 199,207 views when checked, 2026-12-26):
   spinal traction, hip stretch, rhomboids, neck stretch.
   Educational only, safety note.
+
+- @fitonomyapp reel https://www.instagram.com/reel/Dg5C1x-BjCt/
+  (about 6,415,673 views when checked, 2026-12-26):
+  squat mobility, 3 hip control exercises, 90/90 switches.
+  Educational only, safety note.
