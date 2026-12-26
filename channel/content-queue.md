@@ -83,3 +83,10 @@
 - Reference reel https://www.instagram.com/reel/Dg-hPQEqjSy/
   (Med, 2026-12-26): use what is in this video as
   model/reference for production. Original content only.
+
+- @humanmusclelab reel https://www.instagram.com/reel/DfayMY8jAWq/
+  (about 2,216,467 views, 2026-12-26): 3 ab/core
+  variations obliques/full core/full abs.
+- @humanmusclelab reel https://www.instagram.com/reel/Df-1l_4AtdF/
+  (about 10,014,711 views): push-up variations strength.
+  Correction: Haltungia, not Verstandia.
