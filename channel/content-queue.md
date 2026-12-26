@@ -31,3 +31,51 @@
   (about 6,415,673 views when checked, 2026-12-26):
   squat mobility, 3 hip control exercises, 90/90 switches.
   Educational only, safety note.
+
+- @fitonomyapp reel https://www.instagram.com/reel/DhV8LhFhcwu/
+  (about 745,195 views, 2026-12-26): 3 band exercises
+  hips/thighs. Med: use this 2D-in-3D character model,
+  screenshot sent to Claude by email 2026-12-26.
+# Content queue
+- Chest and shoulders like a pro (FlexFit reference,
+  2026-12-25): original German script, form cues,
+  progressive overload, safety note.
+
+- @muscle40plus_ reel https://www.instagram.com/reel/Dgzu1KSxKAY/
+  (about 314,163 views when checked, 2026-12-26):
+  plank myth / spot reduction, fat loss after 40.
+  Pillar: fitness myths with research, original German
+  script, verify studies, no medical advice.
+
+- @yainouil reel https://www.instagram.com/reel/DgvvEOWgTy9/
+  (about 1,217,910 views when checked, 2026-12-26):
+  transformation / health / well-being, French.
+  Pillar: transformation stories, original German,
+  no before/after medical promises.
+
+- Facebook reel https://www.facebook.com/reel/4682013855462524/
+  (Wojiao Bui Bui, 2026-12-26): tricep pushdown proper
+  form for triceps growth. Pillar: exercise form cues,
+  original German script, safety note.
+
+- @nex.tgeneration01 reel https://www.instagram.com/reel/DhXti59vngn/
+  (about 2,083,289 views when checked, 2026-12-26):
+  5x30 butterfly squats every day for a year challenge.
+  Pillar: daily challenge / transformation, original
+  German, safety note, no extreme promises.
+
+- @vertiroo.app reel https://www.instagram.com/reel/DfzcjD6ujEP/
+  (about 5,851,984 views when checked, 2026-12-26):
+  30 days wall sits progression, blood pressure review
+  Edwards et al. 2023. Challenge pillar, verify, safety
+  note, educational only.
+
+- @ironpep1 reel https://www.instagram.com/reel/DhZcn6hIpbF/
+  (about 764,765 views when checked, 2026-12-26):
+  100 frog pumps a day, hips/abs. Challenge pillar,
+  original German, safety note.
+
+- @buffoguy reel https://www.instagram.com/reel/DhVZMjLzDR4/
+  (about 14,271,436 views when checked, 2026-12-26):
+  pull day workout. Form pillar, original German,
+  safety note.
