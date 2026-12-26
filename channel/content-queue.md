@@ -79,3 +79,7 @@
   (about 14,271,436 views when checked, 2026-12-26):
   pull day workout. Form pillar, original German,
   safety note.
+
+- Reference reel https://www.instagram.com/reel/Dg-hPQEqjSy/
+  (Med, 2026-12-26): use what is in this video as
+  model/reference for production. Original content only.
