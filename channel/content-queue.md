@@ -21,3 +21,8 @@
   (about 872,789 views when checked, 2026-12-26):
   tight hips, 2 mobility moves, hip rotation.
   Educational only, safety note.
+
+- @adrian_joven reel https://www.instagram.com/reel/Dg-B1qzAIs9/
+  (about 199,207 views when checked, 2026-12-26):
+  spinal traction, hip stretch, rhomboids, neck stretch.
+  Educational only, safety note.
