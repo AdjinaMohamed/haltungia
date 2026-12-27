@@ -6,3 +6,6 @@
 | 2026-12-28 | Wall sit / isometric training and blood pressure | Still an der Wand sitzen soll mehr bringen als Laufen? | scripts/2026-12-28-wandsitz-blutdruck/brief.md |
 | 2026-12-28 | Progressive overload | Du trainierst seit Wochen gleich und nichts verändert sich? | scripts/2026-12-28-progressiv-steigern/brief.md |
 | 2026-12-28 | Spot reduction myth / plank | Jeden Tag Plank für einen flachen Bauch? | scripts/2026-12-28-plank-mythos-fett/brief.md |
+| 2026-12-29 | Leg press foot position glutes vs quads | Beinpresse, Füße hoch oder tief? | scripts/2026-12-29-beinpresse-fussposition/brief.md |
+| 2026-12-29 | Push-up progression stages | Ein Liegestütz ist nicht immer gleich schwer. | scripts/2026-12-29-liegestuetz-stufen/brief.md |
+| 2026-12-29 | Triceps overhead vs neutral | Weniger Gewicht, aber mehr Muskelwachstum? | scripts/2026-12-29-trizeps-ueberkopf/brief.md |
