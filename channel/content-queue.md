@@ -90,3 +90,7 @@
 - @humanmusclelab reel https://www.instagram.com/reel/Df-1l_4AtdF/
   (about 10,014,711 views): push-up variations strength.
   Correction: Haltungia, not Verstandia.
+
+- @demicstory reel https://www.instagram.com/reel/DgSqBwrz-ml/
+  (about 1,535,666 views, 2026-12-27): glutes or quads,
+  foot position decides. Form pillar, safety note.
