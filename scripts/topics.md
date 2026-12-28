@@ -9,3 +9,6 @@
 | 2026-12-29 | Leg press foot position glutes vs quads | Beinpresse, Füße hoch oder tief? | scripts/2026-12-29-beinpresse-fussposition/brief.md |
 | 2026-12-29 | Push-up progression stages | Ein Liegestütz ist nicht immer gleich schwer. | scripts/2026-12-29-liegestuetz-stufen/brief.md |
 | 2026-12-29 | Triceps overhead vs neutral | Weniger Gewicht, aber mehr Muskelwachstum? | scripts/2026-12-29-trizeps-ueberkopf/brief.md |
+| 2026-12-30 | Glute bridge vs hip thrust EMG | Hip Thrust gilt als König für den Po. | scripts/2026-12-30-glute-bridge/brief.md |
+| 2026-12-30 | Squat depth and ankle mobility | Du kommst bei der Kniebeuge nicht tief, Fersen heben ab. | scripts/2026-12-30-kniebeuge-sprunggelenk/brief.md |
+| 2026-12-30 | Rowing variants EMG / spine load | Rudern ist nicht gleich Rudern. | scripts/2026-12-30-rudern-varianten/brief.md |
