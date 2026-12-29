@@ -12,3 +12,6 @@
 | 2026-12-30 | Glute bridge vs hip thrust EMG | Hip Thrust gilt als König für den Po. | scripts/2026-12-30-glute-bridge/brief.md |
 | 2026-12-30 | Squat depth and ankle mobility | Du kommst bei der Kniebeuge nicht tief, Fersen heben ab. | scripts/2026-12-30-kniebeuge-sprunggelenk/brief.md |
 | 2026-12-30 | Rowing variants EMG / spine load | Rudern ist nicht gleich Rudern. | scripts/2026-12-30-rudern-varianten/brief.md |
+| 2026-12-31 | Frog pumps / bridge hip abduction | Fußsohlen zusammen, Knie offen. | scripts/2026-12-31-frog-pumps/brief.md |
+| 2026-12-31 | Deep squat knee load review | Tief in die Kniebeuge? | scripts/2026-12-31-tiefe-kniebeuge/brief.md |
+| 2026-12-31 | Lat pulldown grip orientation | Breiter Griff für einen breiten Rücken? | scripts/2026-12-31-latzug-griff/brief.md |
