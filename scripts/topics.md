@@ -15,3 +15,6 @@
 | 2026-12-31 | Frog pumps / bridge hip abduction | Fußsohlen zusammen, Knie offen. | scripts/2026-12-31-frog-pumps/brief.md |
 | 2026-12-31 | Deep squat knee load review | Tief in die Kniebeuge? | scripts/2026-12-31-tiefe-kniebeuge/brief.md |
 | 2026-12-31 | Lat pulldown grip orientation | Breiter Griff für einen breiten Rücken? | scripts/2026-12-31-latzug-griff/brief.md |
+| 2027-01-01 | Triceps pushdown form | Beim Trizeps-Pushdown wandern deine Ellbogen nach vorn? | scripts/2027-01-01-trizeps-pushdown-form/brief.md |
+| 2027-01-01 | Side plank / obliques EMG | Seitstütz ist nur etwas für die Taille? | scripts/2027-01-01-seitstuetz-schraege-bauchmuskeln/brief.md |
+| 2027-01-01 | Daily challenge vs weekly plan (ACSM guidelines) | Jeden Tag dieselbe Übung, dreißig Tage lang. | scripts/2027-01-01-challenge-vs-plan/brief.md |
