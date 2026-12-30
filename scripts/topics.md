@@ -15,6 +15,9 @@
 | 2026-12-31 | Frog pumps / bridge hip abduction | Fußsohlen zusammen, Knie offen. | scripts/2026-12-31-frog-pumps/brief.md |
 | 2026-12-31 | Deep squat knee load review | Tief in die Kniebeuge? | scripts/2026-12-31-tiefe-kniebeuge/brief.md |
 | 2026-12-31 | Lat pulldown grip orientation | Breiter Griff für einen breiten Rücken? | scripts/2026-12-31-latzug-griff/brief.md |
-| 2027-01-01 | Triceps pushdown form | Beim Trizeps-Pushdown wandern deine Ellbogen nach vorn? | scripts/2027-01-01-trizeps-pushdown-form/brief.md |
-| 2027-01-01 | Side plank / obliques EMG | Seitstütz ist nur etwas für die Taille? | scripts/2027-01-01-seitstuetz-schraege-bauchmuskeln/brief.md |
-| 2027-01-01 | Daily challenge vs weekly plan (ACSM guidelines) | Jeden Tag dieselbe Übung, dreißig Tage lang. | scripts/2027-01-01-challenge-vs-plan/brief.md |
+| superseded (was 2027-01-01 generic, replaced by Neujahr slate, topic free for later) | Triceps pushdown form | Beim Trizeps-Pushdown wandern deine Ellbogen nach vorn? | scripts/2027-01-01-trizeps-pushdown-form/brief.md |
+| superseded (was 2027-01-01 generic, replaced by Neujahr slate, topic free for later) | Side plank / obliques EMG | Seitstütz ist nur etwas für die Taille? | scripts/2027-01-01-seitstuetz-schraege-bauchmuskeln/brief.md |
+| superseded (was 2027-01-01 generic, replaced by Neujahr slate, topic free for later) | Daily challenge vs weekly plan (ACSM guidelines) | Jeden Tag dieselbe Übung, dreißig Tage lang. | scripts/2027-01-01-challenge-vs-plan/brief.md |
+| 2027-01-01 | Neujahr: smallest first session / habit (Lally et al.) | Neujahr, riesiger Plan, ab heute jeden Tag Vollgas? | scripts/2027-01-01-erstes-training-klein/brief.md |
+| 2027-01-01 | Neujahr: stiff from long sitting, hip/thoracic mobility | Nach Silvester stundenlang gesessen und jetzt steif wie ein Brett? | scripts/2027-01-01-steif-vom-sitzen/brief.md |
+| 2027-01-01 | Neujahr: January is not a sprint, gentle 7-day start (WHO) | Erste Januarwoche, alle geben Vollgas, und du fühlst dich schon zurück? | scripts/2027-01-01-januar-kein-sprint/brief.md |
