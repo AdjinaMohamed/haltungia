@@ -21,3 +21,6 @@
 | 2027-01-01 | Neujahr: smallest first session / habit (Lally et al.) | Neujahr, riesiger Plan, ab heute jeden Tag Vollgas? | scripts/2027-01-01-erstes-training-klein/brief.md |
 | 2027-01-01 | Neujahr: stiff from long sitting, hip/thoracic mobility | Nach Silvester stundenlang gesessen und jetzt steif wie ein Brett? | scripts/2027-01-01-steif-vom-sitzen/brief.md |
 | 2027-01-01 | Neujahr: January is not a sprint, gentle 7-day start (WHO) | Erste Januarwoche, alle geben Vollgas, und du fühlst dich schon zurück? | scripts/2027-01-01-januar-kein-sprint/brief.md |
+| 2027-01-02 | Triceps pushdown form / fixed elbows (Maeo neutral arm) | Dein Pushdown wird heimlich zur Schulterübung? | scripts/2027-01-02-trizeps-pushdown-form/brief.md |
+| 2027-01-02 | Side plank / obliques EMG (Escamilla) | Seitstütz sieht ruhig aus, arbeitet aber richtig hart? | scripts/2027-01-02-seitstuetz-schraege-bauchmuskeln/brief.md |
+| 2027-01-02 | Daily challenge vs weekly plan (ACSM guidelines) | Dreißig Tage dieselbe Übung, jeden Tag, klingt stark? | scripts/2027-01-02-challenge-vs-plan/brief.md |
