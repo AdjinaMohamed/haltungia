@@ -24,3 +24,6 @@
 | 2027-01-02 | Triceps pushdown form / fixed elbows (Maeo neutral arm) | Dein Pushdown wird heimlich zur Schulterübung? | scripts/2027-01-02-trizeps-pushdown-form/brief.md |
 | 2027-01-02 | Side plank / obliques EMG (Escamilla) | Seitstütz sieht ruhig aus, arbeitet aber richtig hart? | scripts/2027-01-02-seitstuetz-schraege-bauchmuskeln/brief.md |
 | 2027-01-02 | Daily challenge vs weekly plan (ACSM guidelines) | Dreißig Tage dieselbe Übung, jeden Tag, klingt stark? | scripts/2027-01-02-challenge-vs-plan/brief.md |
+| 2027-01-03 | Band placement hips / gluteus medius (Cambridge) | Band nur über den Knien? | scripts/2027-01-03-band-tiefer-huefte/brief.md |
+| 2027-01-03 | Incline vs flat bench press upper chest (Trebs) | Flach drücken für die obere Brust? | scripts/2027-01-03-bankwinkel-obere-brust/brief.md |
+| 2027-01-03 | Daily butterfly-squat challenge caution / knee load (van Rossom) | Fünf mal dreißig Butterfly-Squats, jeden Tag, ein Jahr lang? | scripts/2027-01-03-butterfly-squats-dosierung/brief.md |
