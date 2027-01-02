@@ -27,3 +27,6 @@
 | 2027-01-03 | Band placement hips / gluteus medius (Cambridge) | Band nur über den Knien? | scripts/2027-01-03-band-tiefer-huefte/brief.md |
 | 2027-01-03 | Incline vs flat bench press upper chest (Trebs) | Flach drücken für die obere Brust? | scripts/2027-01-03-bankwinkel-obere-brust/brief.md |
 | 2027-01-03 | Daily butterfly-squat challenge caution / knee load (van Rossom) | Fünf mal dreißig Butterfly-Squats, jeden Tag, ein Jahr lang? | scripts/2027-01-03-butterfly-squats-dosierung/brief.md |
+| 2027-01-04 | Pull-up grip variations EMG (Dickie et al. 2017) | Obergriff, Untergriff oder neutral: Welcher Klimmzug baut den Rücken am besten? | scripts/2027-01-04-klimmzug-griff/brief.md |
+| 2027-01-04 | Standing vs seated calf raise hypertrophy (Kinoshita et al. 2023) | Sitzendes Wadenheben für die tiefe Wade, stehendes für die sichtbare? | scripts/2027-01-04-wadenheben-stehend-sitzend/brief.md |
+| 2027-01-04 | Incline vs preacher curl regional growth (Kassiano et al. 2025) | Schrägbank-Curl oder Scottbank-Curl: Welcher baut den Bizeps besser? | scripts/2027-01-04-curl-schraegbank-scottbank/brief.md |
